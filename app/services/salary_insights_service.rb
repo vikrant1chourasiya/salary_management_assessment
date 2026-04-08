@@ -1,0 +1,2 @@
+class SalaryInsightsService
+end
